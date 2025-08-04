@@ -1,0 +1,26 @@
+{
+	"activeEnviornment" : "QA",
+	"enviornments" : 
+	{
+		"QA" :
+		{
+			"baseURL" : "https://www.automationexercise.com/" ,
+			"userName" : "Shashank",
+			"password" : "65456465"
+		},
+		
+		"Stage" :
+		{
+			"baseURL" : "https://www.automationexercise.com/" ,
+			"userName" : "Shashank",
+			"password" : "65456465"
+		},
+		
+		"Prod" :
+		{
+			"baseURL" : "https://www.automationexercise.com/" ,
+			"userName" : "Shashank",
+			"password" : "65456465"
+		}
+	}
+}
